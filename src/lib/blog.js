@@ -1,4 +1,5 @@
 // Blog utilities for markdown processing
+import DOMPurify from 'dompurify';
 import { marked } from 'marked';
 
 // Single data source for all blog posts
@@ -133,7 +134,7 @@ export const getBlogPostContent = async (slug) => {
     const contentWithoutFrontmatter = markdownContent.replace(/^---[\s\S]*?---\s*/m, '');
 
     // Parse markdown to HTML
-    const htmlContent = marked(contentWithoutFrontmatter);
+    const htmlContent = DOMPurify.sanitize(marked(contentWithoutFrontmatter));
 
     return htmlContent;
   } catch (error) {
