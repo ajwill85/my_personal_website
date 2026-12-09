@@ -11,7 +11,7 @@ const ALL_POSTS = [
     category: 'DevOps',
     excerpt: 'A sentiment-analyzer side project sat idle and added about $100 a month to my AWS bill. Cost Explorer made the spike obvious, Amazon Q found the NAT gateway behind it, and terraform destroy shut the stack down.',
     tags: ['AWS', 'DevOps', 'Terraform', 'Amazon Q', 'Cost Explorer', 'EC2', 'Cost Optimization'],
-    status: 'draft'
+    status: 'published'
   },
   {
     slug: 'three-legged-trust-stool',
