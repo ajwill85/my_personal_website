@@ -101,6 +101,13 @@ const Certifications = () => {
       certUrl: 'https://www.credly.com/badges/42eb5cf5-0f64-400a-8a9a-ff47547f75b8'
     },
     {
+      name: 'AWS Certified AI Business Strategist',
+      issuer: 'AWS',
+      year: '2026',
+      category: 'ai',
+      certUrl: 'https://www.credly.com/badges/11df1141-35b8-4769-9b67-d3e57d99c1e3'
+    },
+    {
       name: 'AIGP (AI Governance Professional)',
       issuer: 'IAPP',
       expected: '2027',
@@ -108,14 +115,14 @@ const Certifications = () => {
       planned: true,
       certUrl: 'https://www.iapp.org/certify/aigp'
     },
-    {
-      name: 'Claude Certified Architect – Foundations (CCA-F)',
-      issuer: 'Anthropic',
-      expected: '2027',
-      category: 'ai',
-      planned: true,
-      certUrl: 'https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request'
-    },
+    // {
+    //   name: 'Claude Certified Architect – Foundations (CCA-F)',
+    //   issuer: 'Anthropic',
+    //   expected: '2027',
+    //   category: 'ai',
+    //   planned: true,
+    //   certUrl: 'https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request'
+    // },
     {
       name: 'ISC² AI Security',
       issuer: 'ISC2',
@@ -124,14 +131,14 @@ const Certifications = () => {
       planned: true,
       certUrl: 'https://www.isc2.org/new-ai-certification'
     },
-    {
-      name: 'Advanced in AI Security Management (AAISM)',
-      issuer: 'ISACA',
-      expected: '2027',
-      category: 'ai',
-      planned: true,
-      certUrl: 'https://www.isaca.org/credentialing/aaism'
-    },
+    // {
+    //   name: 'Advanced in AI Security Management (AAISM)',
+    //   issuer: 'ISACA',
+    //   expected: '2027',
+    //   category: 'ai',
+    //   planned: true,
+    //   certUrl: 'https://www.isaca.org/credentialing/aaism'
+    // },
     // Cloud certs
     {
       name: 'AWS Cloud Institute - Cloud Application Developer',
@@ -149,14 +156,13 @@ const Certifications = () => {
       certUrl: 'https://www.credly.com/badges/2d075048-9a61-43d9-8b97-58ff84aa0555'
     },
     {
-      name: 'AWS Certified Developer',
+      name: 'AWS Certified Developer – Associate',
       issuer: 'AWS',
-      expected: '2026',
+      year: '2026',
       category: 'cloud',
-      inProgress: true,
-      certUrl: 'https://aws.amazon.com/certification/certified-developer-associate/'
+      certUrl: 'https://www.credly.com/badges/4d48a3ef-65a3-4cce-a966-473fff73bce9'
     },
-    // Intentionally hidden — kept off the page.
+    // Hidden, not shown as in progress.
     // {
     //   name: 'Google Associate Cloud Engineer (ACE)',
     //   issuer: 'Google',
@@ -199,23 +205,23 @@ const Certifications = () => {
       details: '10 specializations including Privacy, GRC, TPRM, PIAs, Data Mapping',
       certUrl: 'https://www.credly.com/badges/de15b56a-e8ba-4e88-9de3-25cde63f3122'
     },
-    {
-      name: 'CIPP/US',
-      issuer: 'IAPP',
-      expected: '2027',
-      category: 'privacy',
-      planned: true,
-      certUrl: 'https://iapp.org/certify/cipp/'
-    },
-    {
-      name: 'Fellow of Information Privacy (FIP)',
-      issuer: 'IAPP',
-      expected: '2027',
-      category: 'privacy',
-      planned: true,
-      details: 'Milestone designation unlocked by AIGP & CIPP/US with CISSP experience waiver.',
-      certUrl: 'https://iapp.org/certify/fip/'
-    },
+    // {
+    //   name: 'CIPP/US',
+    //   issuer: 'IAPP',
+    //   expected: '2027',
+    //   category: 'privacy',
+    //   planned: true,
+    //   certUrl: 'https://iapp.org/certify/cipp/'
+    // },
+    // {
+    //   name: 'Fellow of Information Privacy (FIP)',
+    //   issuer: 'IAPP',
+    //   expected: '2027',
+    //   category: 'privacy',
+    //   planned: true,
+    //   details: 'Milestone designation unlocked by AIGP & CIPP/US with CISSP experience waiver.',
+    //   certUrl: 'https://iapp.org/certify/fip/'
+    // },
     // {
     //   name: 'HITRUST Certified CSF Practitioner (CCSFP)',
     //   issuer: 'HITRUST',
@@ -242,6 +248,14 @@ const Certifications = () => {
     // page; anyone who wants the full list can dig into the Credly profile.
     // Uncomment to surface
     // ---------------------------------------------------------------------
+    // {
+    //   name: 'Certified GRC Engineer - Foundations (CGE-F)',
+    //   issuer: 'GRC Engineering Club',
+    //   year: '2026',
+    //   category: 'security',
+    //   details: 'Foundational credential',
+    //   certUrl: 'https://cert.grcengclub.com/verify/cgefoundations-11bd5145-a7c4-fefa-3d45-4aeb2a75afe8'
+    // },
     // {
     //   name: 'Security Leadership (GSLC)',
     //   issuer: 'GIAC',
@@ -403,6 +417,18 @@ const Certifications = () => {
               <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
             </svg>
             View more verified credentials on Credly
+          </a>
+          <a
+            className="cert-credly-link"
+            href="https://www.credential.net/profile/akeemwilliams232209/wallet"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="8" r="7" />
+              <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+            </svg>
+            View more verified credentials on Accredible
           </a>
         </div>
       </div>
