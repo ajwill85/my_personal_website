@@ -383,7 +383,9 @@
 
 .cert-footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  gap: 0.75rem;
   padding: 0 2rem;
 }
 
