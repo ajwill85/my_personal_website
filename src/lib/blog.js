@@ -9,8 +9,8 @@ const ALL_POSTS = [
     title: 'How Amazon Q and Terraform Destroy saved me $100 a month!',
     date: '2026-04-14',
     category: 'DevOps',
-    excerpt: 'I recently used Terraform to manage my AWS infrastructure for a pet project I was working on, but I never realized how much I was wasting until I started using Amazon Q to analyze my costs. I was able to identify several areas where I could optimize my spending, and I\'m excited to share my findings with you.',
-    tags: ['AWS', 'DevOps', 'Terraform', 'Amazon Q', 'Cost Optimization', 'Infrastructure as Code', 'CloudFormation', 'Security', 'Compliance', 'Risk Management', 'Third Party Risk Management', 'Security Audit'],
+    excerpt: 'A sentiment-analyzer side project sat idle and added about $100 a month to my AWS bill. Cost Explorer made the spike obvious, Amazon Q found the NAT gateway behind it, and terraform destroy shut the stack down.',
+    tags: ['AWS', 'DevOps', 'Terraform', 'Amazon Q', 'Cost Explorer', 'EC2', 'Cost Optimization'],
     status: 'draft'
   },
   {
@@ -133,8 +133,15 @@ export const getBlogPostContent = async (slug) => {
     // Strip YAML frontmatter (everything between --- and ---)
     const contentWithoutFrontmatter = markdownContent.replace(/^---[\s\S]*?---\s*/m, '');
 
+    // Drafts link to the real file so the editor preview can open it.
+    // The site serves those files from public/ at /blog/.
+    const contentForSite = contentWithoutFrontmatter.replace(
+      /\]\((?:\.\.\/)+public\/blog\//g,
+      '](/blog/'
+    );
+
     // Parse markdown to HTML
-    const htmlContent = DOMPurify.sanitize(marked(contentWithoutFrontmatter));
+    const htmlContent = DOMPurify.sanitize(marked(contentForSite));
 
     return htmlContent;
   } catch (error) {
