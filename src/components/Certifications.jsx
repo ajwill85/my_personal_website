@@ -39,17 +39,17 @@ const Certifications = () => {
     {
       name: 'Certified GRC Engineer - Practitioner (CGE-P)',
       issuer: 'GRC Engineering Club',
-      expected: '2026',
+      year: '2026',
       category: 'security',
-      inProgress: true,
-      certUrl: 'https://www.grcengclub.com/academy'
+      certUrl: 'https://cert.grcengclub.com/verify/cgep-d945f486-f91b-da5a-39b6-919accbd2639'
     },
     {
       name: 'Certified GRC Engineer - AWS Specialty (CGE-AWS)',
       issuer: 'GRC Engineering Club',
       expected: '2027',
       category: 'security',
-      planned: true
+      inProgress: true,
+      certUrl: 'https://www.grcengclub.com/academy'
     },
     {
       name: 'Certified in Risk and Information Systems Control (CRISC)',
