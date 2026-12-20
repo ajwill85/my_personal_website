@@ -79,6 +79,14 @@ const Skills = () => {
         'Containerization (Docker)',
         'CI/CD (GitHub Actions, Pipelines)'
       ]
+    },
+    {
+      title: 'Platforms',
+      groups: [
+        { label: 'GRC', items: 'Vanta, OneTrust, Compyl, ServiceNow' },
+        { label: 'AI Development', items: 'Claude Code, Grok\u00a0Bot, Cursor, Antigravity' },
+        { label: 'Cloud Security', items: 'Wiz' },
+      ]
     }
   ];
 
@@ -94,9 +102,16 @@ const Skills = () => {
             >
               <h3>{category.title}</h3>
               <ul>
-                {category.skills.map((skill, skillIndex) => (
-                  <li key={skillIndex}>{skill}</li>
-                ))}
+                {category.groups
+                  ? category.groups.map((group) => (
+                      <li key={group.label}>
+                        <span className="skill-group-label">{group.label}</span>
+                        <span className="skill-group-items">{group.items}</span>
+                      </li>
+                    ))
+                  : category.skills.map((skill, skillIndex) => (
+                      <li key={skillIndex}>{skill}</li>
+                    ))}
               </ul>
             </div>
           ))}

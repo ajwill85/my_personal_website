@@ -30,18 +30,19 @@ const Certifications = () => {
       certUrl: 'https://www.credly.com/badges/cf764458-0e06-43b7-a325-5e42539223b4'
     },
     {
+      name: 'Certified GRC Engineer - Practitioner (CGE-P)',
+      issuer: 'GRC Engineering Club',
+      year: '2026',
+      category: 'security',
+      highlight: true,
+      certUrl: 'https://cert.grcengclub.com/verify/cgep-d945f486-f91b-da5a-39b6-919accbd2639'
+    },
+    {
       name: 'Certified GRC Engineer - Auditor (CGE-AUD)',
       issuer: 'GRC Engineering Club',
       year: '2026',
       category: 'security',
       certUrl: 'https://cert.grcengclub.com/verify/cgeaud-4433d608-0b63-43cf-a782-2229d291450c'
-    },
-    {
-      name: 'Certified GRC Engineer - Practitioner (CGE-P)',
-      issuer: 'GRC Engineering Club',
-      year: '2026',
-      category: 'security',
-      certUrl: 'https://cert.grcengclub.com/verify/cgep-d945f486-f91b-da5a-39b6-919accbd2639'
     },
     {
       name: 'Certified GRC Engineer - AWS Specialty (CGE-AWS)',
@@ -60,21 +61,29 @@ const Certifications = () => {
       certUrl: 'https://www.isaca.org/credentialing/crisc'
     },
     // {
-    //   name: 'Certified Information Systems Auditor (CISA)',
-    //   issuer: 'ISACA',
-    //   expected: '2027',
-    //   category: 'security',
-    //   planned: true,
-    //   certUrl: 'https://www.isaca.org/credentialing/cisa'
-    // },
-    // {
     //   name: 'Certified in Governance, Risk and Compliance (CGRC)',
     //   issuer: 'ISC2',
-    //   expected: '2026',
+    //   expected: '2027',
     //   category: 'security',
     //   planned: true,
     //   details: 'NIST RMF / FedRAMP authorization (ATO) lifecycle',
     //   certUrl: 'https://www.isc2.org/certifications/cgrc'
+    // },
+    // {
+    //   name: 'Third Party Risk Management Practitioner (TPRMP)',
+    //   issuer: 'TPRA',
+    //   expected: '2027',
+    //   category: 'security',
+    //   planned: true,
+    //   certUrl: 'https://www.tprassociation.org/certifications'
+    // },
+    // {
+    //   name: 'Certified Information Systems Auditor (CISA)',
+    //   issuer: 'ISACA',
+    //   expected: '2028',
+    //   category: 'security',
+    //   planned: true,
+    //   certUrl: 'https://www.isaca.org/credentialing/cisa'
     // },
     // AI certs
     {
@@ -112,7 +121,7 @@ const Certifications = () => {
       issuer: 'IAPP',
       expected: '2027',
       category: 'ai',
-      planned: true,
+      inProgress: true,
       certUrl: 'https://www.iapp.org/certify/aigp'
     },
     // {
@@ -128,24 +137,32 @@ const Certifications = () => {
       issuer: 'ISC2',
       expected: '2027',
       category: 'ai',
-      planned: true,
+      inProgress: true,
       certUrl: 'https://www.isc2.org/new-ai-certification'
     },
-    // {
-    //   name: 'Advanced in AI Security Management (AAISM)',
-    //   issuer: 'ISACA',
-    //   expected: '2027',
-    //   category: 'ai',
-    //   planned: true,
-    //   certUrl: 'https://www.isaca.org/credentialing/aaism'
-    // },
+    {
+      name: 'Advanced in AI Security Management (AAISM)',
+      issuer: 'ISACA',
+      expected: '2027',
+      category: 'ai',
+      planned: true,
+      certUrl: 'https://www.isaca.org/credentialing/aaism'
+    },
     // Cloud certs
+    {
+      name: 'AWS Certified Developer – Associate',
+      issuer: 'AWS',
+      year: '2026',
+      category: 'cloud',
+      highlight: true,
+      certUrl: 'https://www.credly.com/badges/4d48a3ef-65a3-4cce-a966-473fff73bce9'
+    },
     {
       name: 'AWS Cloud Institute - Cloud Application Developer',
       issuer: 'AWS',
       year: '2026',
       category: 'cloud',
-      highlight: true,
+      highlight: false,
       certUrl: 'https://www.credly.com/badges/c6ad1947-e1e2-466f-a3f1-a031517f4349'
     },
     {
@@ -154,13 +171,6 @@ const Certifications = () => {
       year: '2025',
       category: 'cloud',
       certUrl: 'https://www.credly.com/badges/2d075048-9a61-43d9-8b97-58ff84aa0555'
-    },
-    {
-      name: 'AWS Certified Developer – Associate',
-      issuer: 'AWS',
-      year: '2026',
-      category: 'cloud',
-      certUrl: 'https://www.credly.com/badges/4d48a3ef-65a3-4cce-a966-473fff73bce9'
     },
     // Hidden, not shown as in progress.
     // {
@@ -205,23 +215,23 @@ const Certifications = () => {
       details: '10 specializations including Privacy, GRC, TPRM, PIAs, Data Mapping',
       certUrl: 'https://www.credly.com/badges/de15b56a-e8ba-4e88-9de3-25cde63f3122'
     },
-    // {
-    //   name: 'CIPP/US',
-    //   issuer: 'IAPP',
-    //   expected: '2027',
-    //   category: 'privacy',
-    //   planned: true,
-    //   certUrl: 'https://iapp.org/certify/cipp/'
-    // },
-    // {
-    //   name: 'Fellow of Information Privacy (FIP)',
-    //   issuer: 'IAPP',
-    //   expected: '2027',
-    //   category: 'privacy',
-    //   planned: true,
-    //   details: 'Milestone designation unlocked by AIGP & CIPP/US with CISSP experience waiver.',
-    //   certUrl: 'https://iapp.org/certify/fip/'
-    // },
+    {
+      name: 'CIPP/US',
+      issuer: 'IAPP',
+      expected: '2027',
+      category: 'privacy',
+      planned: true,
+      certUrl: 'https://iapp.org/certify/cipp/'
+    },
+    {
+      name: 'Fellow of Information Privacy (FIP)',
+      issuer: 'IAPP',
+      expected: '2027',
+      category: 'privacy',
+      planned: true,
+      details: 'Milestone designation unlocked by AIGP & CIPP/US with CISSP experience waiver.',
+      certUrl: 'https://iapp.org/certify/fip/'
+    },
     // {
     //   name: 'HITRUST Certified CSF Practitioner (CCSFP)',
     //   issuer: 'HITRUST',
